@@ -7,7 +7,7 @@ console.log(names.length)
 /* pop, push, shift, unshift, join, forEach, indexOf & lastIndexOf,  */
 console.log(names.pop()) // Removes the last element from an array
 console.log(names.push("Juwon")) // Adds a new element to an array (at the end):
-console.log(names.unshift("Jeff")) // Adds a new element to an array (at the beginning
+console.log(names.unshift("Jeff")) // Adds a new element to an array (at the beginning)
 console.log(names.shift()) //  Removes the first array element and "shifts" all other elements to a lower index
 console.log("This is the new names list : " + names)
 
@@ -99,5 +99,8 @@ const results = products.filter(p =>
 console.log(available);
 console.log(cheap);
 console.log(results);
+
+
+console.log("This is me testing to git!!")
 
 
